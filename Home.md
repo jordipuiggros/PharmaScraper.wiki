@@ -2,7 +2,7 @@ Aquest repositori forma part de la Pràctica 1 de l'assignatura Tipologia i cicl
 
 Els fitxers que podreu trobar en aquest repositori són els següents:
 
-README: Fitxer on detallarem les llibreries empreades pel funcionament del Scraper.
+README: Fitxer on detallarem les llibreries emprades pel funcionament del Scraper.
 farmacias.py: Es un fitxer de phyton on hi hem creat la classe farmacia i totes les funcions que permeten obtenir les dades
 main.py : En aquest fitxer phyton s'executa la funció que crearà un objecte de la classe farmacia i executarà les diferens funcions amb les que compta la classe farmacia per tal de construïr el dataset amb totes les dades.
 farmaDataset.csv : En aquest csv hi trobarem el dataset resultat d'executar el webscraper.
